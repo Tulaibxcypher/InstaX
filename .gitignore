@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.key
+*password*
+*credential*
+browser_profile/
+content/
+reels/
+posts.json
+posts.db
+logs/*
+screenshots/
+screenshots/errors/*
